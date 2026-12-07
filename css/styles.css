@@ -1,0 +1,647 @@
+/* Gulf View Pools LLC custom styles */
+
+:root
+{
+    --navy:#063b4a;
+    --deep:#052d39;
+    --teal:#0b7180;
+    --aqua:#8ed9d2;
+    --sand:#f3eee5;
+    --ink:#19343b;
+    --muted:#667b80;
+    --white:#fff;
+    --shadow:0 18px 50px rgba(5,45,57,.13)
+}
+
+*
+{
+    box-sizing:border-box
+} 
+
+html
+{
+    scroll-behavior:smooth;
+    scroll-padding-top:85px
+}
+
+body
+{
+    font-family:'DM Sans',sans-serif;
+    color:var(--ink);
+    overflow-x:hidden
+} 
+
+h1,h2,h3,.serif
+{
+    font-family:'Playfair Display',serif
+}
+
+a
+{
+    text-decoration:none
+} 
+
+.section-pad
+{
+    padding:100px 0
+} 
+
+.eyebrow
+{
+    color:var(--teal);
+    font-size:.76rem;
+    font-weight:700;
+    letter-spacing:.19em;
+    text-transform:uppercase
+} 
+
+.section-title
+{
+    font-size:clamp(2.2rem,4vw,3.5rem);
+    line-height:1.12;
+    color:var(--navy)
+} 
+
+.section-lead
+{
+    color:var(--muted);
+    max-width:650px;
+    line-height:1.8
+}
+    
+.navbar
+{
+    background:rgba(5,45,57,.96);
+    backdrop-filter:blur(12px);
+    padding:14px 0;transition:.25s
+}
+ 
+.navbar.scrolled
+{
+    box-shadow:0 8px 28px rgba(0,0,0,.16);
+    padding:9px 0
+}
+
+.brand-mark
+{
+    display:flex;
+    align-items:center;
+    gap:11px;
+    color:#fff;
+    font-weight:700;
+    letter-spacing:.06em
+}
+
+.brand-icon
+{
+    width:43px;
+    height:43px;
+    border:1px solid rgba(37, 38, 38, 0.8);
+    border-radius:50%;
+    display:grid;
+    place-items:center;
+    color:var(--aqua);
+    font-size:1.35rem
+}
+
+.brand-name
+{
+    line-height:1.05
+}
+
+.brand-name small
+{
+    display:block;
+    font-size:.57rem;
+    letter-spacing:.25em;
+    color:var(--aqua);
+    margin-top:5px
+}
+
+.navbar .nav-link
+{
+    color:rgba(255,255,255,.85);
+    font-size:.88rem;
+    font-weight:600;
+    margin:0 7px
+}
+
+.navbar .nav-link:hover,.navbar .nav-link.active
+{
+    color:var(--aqua)
+}
+
+.btn-gvp
+{
+    background:var(--aqua);
+    color:var(--deep);
+    font-weight:700;
+    border:0;
+    border-radius:3px;
+    padding:13px 23px;
+    letter-spacing:.02em;
+    transition:.25s
+}
+
+.btn-gvp:hover
+{
+    background:#b4eee7;
+    color:var(--deep);
+    transform:translateY(-2px)
+}
+
+.btn-outline-light
+{
+    border-radius:3px;
+    padding:12px 22px;
+    font-weight:600
+}
+
+.hero
+{
+    min-height:790px;
+    height:92vh;
+    max-height:980px;
+    position:relative;
+    display:flex;
+    align-items:center;
+    color:#fff;
+    background:linear-gradient(90deg,rgba(3,35,45,.82),rgba(3,35,45,.38) 58%,rgba(3,35,45,.08)),url('/images/pool-new-structure-curtains.jpg') center/cover no-repeat
+}
+
+.hero:after
+{
+    content:'';
+    position:absolute;
+    inset:auto 0 0;
+    height:150px;
+    background:linear-gradient(transparent,rgba(3,35,45,.35))
+}
+
+.hero-content
+{
+    position:relative;
+    z-index:1;
+    padding-top:65px
+}
+
+.hero-kicker
+{
+    color:var(--aqua);
+    font-weight:700;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    font-size:.8rem
+}
+
+.hero h1
+{
+    font-size:clamp(3.2rem,7vw,6.6rem);
+    line-height:.99;
+    max-width:850px;
+    margin:22px 0
+}
+
+.hero p
+{
+    font-size:1.12rem;
+    line-height:1.8;
+    color:rgba(255,255,255,.88);
+    max-width:590px
+}
+
+.hero-actions
+{
+    display:flex;
+    gap:13px;
+    flex-wrap:wrap;
+    margin-top:32px
+}
+
+.hero-note
+{
+    margin-top:48px;
+    color:rgba(255,255,255,.78);
+    font-size:.8rem;
+    letter-spacing:.1em;
+    text-transform:uppercase
+}
+
+.hero-note span
+{
+    color:var(--aqua);
+    margin:0 10px
+}
+
+.intro-band
+{
+    background:var(--sand);
+    padding:25px 0
+}
+
+.intro-band .item
+{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+    color:var(--navy);
+    font-weight:700;
+    font-size:.9rem
+}
+
+.intro-band i
+{
+    font-size:1.35rem;
+    color:var(--teal)
+}
+
+.about-photo
+{
+    min-height:520px;
+    height:100%;
+    border-radius:4px;
+    background:url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85') center/cover;
+    position:relative
+}
+
+.about-photo:after
+{
+    content:'';
+    position:absolute;
+    inset:18px;
+    border:1px solid rgba(255,255,255,.65);
+    pointer-events:none
+}
+
+.about-copy
+{
+    padding:30px 0 30px 35px
+}
+
+.check-list
+{
+    list-style:none;
+    padding:0;margin:25px 0
+}
+
+.check-list li
+{
+    margin:13px 0;
+    color:var(--ink)
+}
+
+.check-list i
+{
+    color:var(--teal);
+    margin-right:10px
+}
+
+.services
+{
+    background:#f7f9f8
+}
+
+.service-card
+{
+    height:100%;
+    background:#fff;
+    border:0;
+    border-radius:4px;
+    overflow:hidden;
+    box-shadow:0 8px 35px rgba(5,45,57,.07);
+    transition:.3s
+}
+
+.service-card:hover
+{
+    transform:translateY(-8px);
+    box-shadow:var(--shadow)
+}
+
+.service-img
+{
+    height:230px;
+    object-fit:cover;
+    width:100%;
+    transition:transform .5s
+}
+
+.service-card:hover .service-img
+{
+    transform:scale(1.04)
+}
+
+.service-img-wrap
+{
+    overflow:hidden
+}
+
+.service-body
+{
+    padding:27px
+}
+
+.service-icon
+{
+    width:48px;
+    height:48px;
+    border-radius:50%;
+    background:#e5f5f2;
+    color:var(--teal);
+    display:grid;
+    place-items:center;
+    font-size:1.3rem;
+    margin-bottom:17px
+}
+
+.service-body h3
+{
+    font-size:1.45rem;
+    color:var(--navy)
+}
+
+.service-body p
+{
+    color:var(--muted);
+    line-height:1.75;
+    font-size:.94rem
+}
+
+.text-link
+{
+    color:var(--teal);
+    font-weight:700;
+    font-size:.88rem
+}
+
+.text-link i
+{
+    margin-left:6px;
+    transition:.2s
+}
+
+.text-link:hover i
+{
+    margin-left:11px
+}
+
+.statement
+{
+    background:linear-gradient(rgba(4,48,60,.82),rgba(4,48,60,.82)),url('https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=2000&q=85') center/cover fixed;
+    color:#fff;
+    text-align:center
+}
+
+.statement h2
+{
+    font-size:clamp(2.3rem,5vw,4.2rem);
+    max-width:900px;
+    margin:18px auto
+}
+
+.statement p
+{
+    color:rgba(255,255,255,.82);
+    max-width:680px;
+    margin:0 auto 30px;
+    line-height:1.8
+}
+
+.gallery-item
+{
+    position:relative;
+    overflow:hidden;
+    border-radius:4px;
+    height:290px;
+    background:#dce8e6
+}
+
+.gallery-item img
+{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:transform .5s
+}
+
+.gallery-item:hover img
+{
+    transform:scale(1.07)
+}
+
+.gallery-item:after
+{
+    content:'Gulf View Pools Project';
+    position:absolute;
+    left:18px;
+    bottom:17px;
+    color:#fff;
+    font-weight:700;
+    text-shadow:0 2px 8px #000;
+    opacity:0;
+    transition:.25s
+}
+
+.gallery-item:hover:after
+{
+    opacity:1
+}
+
+.areas
+{
+    background:var(--sand)
+}
+
+.area-pill
+{
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    background:#fff;
+    padding:15px 19px;
+    margin:7px;
+    border-radius:3px;
+    color:var(--navy);
+    font-weight:700;
+    box-shadow:0 5px 20px rgba(5,45,57,.05)
+}
+
+.area-pill i
+{
+    color:var(--teal)
+}
+
+.contact-section
+{
+    background:var(--deep);
+    color:#fff
+}
+
+.contact-section .section-title
+{
+    color:#fff
+}
+
+.contact-card
+{
+    height:100%;
+    padding:28px;
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:4px
+}
+
+.contact-card i
+{
+    font-size:1.6rem;
+    color:var(--aqua)
+}
+
+.contact-card h3
+{
+    font-size:1.2rem;
+    margin:15px 0 8px
+}
+
+.contact-card p,.contact-card a
+{
+    color:rgba(255,255,255,.75);
+    margin:0;
+    line-height:1.7
+}
+
+.form-control,.form-select
+{
+    border-radius:3px;
+    padding:13px 14px;
+    border:1px solid #dbe4e2
+}
+
+.form-control:focus,.form-select:focus
+{
+    border-color:var(--teal);
+    box-shadow:0 0 0 .2rem rgba(11,113,128,.14)
+}
+
+.contact-form
+{
+    background:#fff;
+    color:var(--ink);
+    padding:35px;
+    border-radius:4px
+}
+
+.contact-form h3
+{
+    color:var(--navy);
+    font-size:1.8rem
+}
+
+footer
+{
+    background:#03232c;
+    color:rgba(255,255,255,.68);
+    padding:30px 0;
+    font-size:.85rem
+}
+
+footer a
+{
+    color:var(--aqua)
+}
+
+.footer-brand
+{
+    color:#fff;
+    font-weight:700;
+    letter-spacing:.06em
+}
+
+.back-top
+{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:44px;
+    height:44px;
+    border:0;
+    border-radius:50%;
+    background:var(--aqua);
+    color:var(--deep);
+    font-size:1.2rem;
+    display:none;
+    z-index:999;
+    box-shadow:var(--shadow)
+}
+
+.back-top.show
+{
+    display:grid;
+    place-items:center
+}
+
+@media(max-width:991px)
+{
+.navbar-collapse
+{
+    padding:15px 0
+}
+.navbar .nav-link
+{
+    padding:9px 0
+}
+.hero
+{
+    height:auto;
+    min-height:700px
+}
+.about-copy
+{
+    padding:40px 0 0
+}
+.section-pad
+{
+    padding:75px 0
+}
+}
+@media(max-width:575px)
+{
+.hero
+{
+    min-height:690px;
+    background-position:58% center
+}
+.hero h1
+{
+    font-size:3.35rem
+}
+.hero p
+{
+    font-size:1rem
+}
+.hero-note
+{
+    font-size:.67rem
+}
+.intro-band .item
+{
+    justify-content:flex-start;
+    padding:8px 20px
+}
+.section-pad
+{
+    padding:62px 0
+}
+.about-photo
+{
+    min-height:350px
+}
+.contact-form
+{
+    padding:24px
+}
+.gallery-item
+{
+    height:240px
+}
+}
