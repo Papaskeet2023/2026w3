@@ -27,5 +27,5 @@ const body = encodeURIComponent(
 `Name: ${data.get('name')}\nPhone: ${data.get('phone') || 'Not provided'}\nEmail: ${data.get('email')}\nService: ${data.get('service')}\n\nProject details:\n${data.get('message') || 'No additional details provided.'}`
 );
 // Replace this placeholder with your preferred business email address.
-window.location.href = `mailto:?subject=${subject}&body=${body}`;
+window.location.href = `mailto:sales@gulfviewpoolsllc.com?subject=${subject}&body=${body}`;
 });
